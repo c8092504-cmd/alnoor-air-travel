@@ -1351,9 +1351,6 @@ export default function App() {
                         alt={dest.name}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
-                      <span className="absolute top-3 right-3 bg-black/55 backdrop-blur text-white text-[11px] font-bold px-2.5 py-1 rounded-full">
-                        {dest.gallery.length} photos
-                      </span>
                     </div>
                     <div className="p-4 w-full">
                       <div className="flex items-center justify-between gap-2">
